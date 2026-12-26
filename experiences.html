@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stages et Expériences - Mon Site Personnel</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <button type="button" class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu">&#9776;</button>
+    Med Taha Fourati
+  </div>
+
+  <div id="menu" class="collapse">
+    <aside class="profile">
+      <img class="pfp" src="assets/profile.jpg" alt="Photo de Med Taha Fourati">
+      <p class="name">Med Taha Fourati</p>
+      <p class="desc">Étudiant en informatique à l’IIT</p>
+      <h2>Contact</h2>
+      <ul class="contact-links">
+        <li><a href="https://tinyurl.com/med-taha-fourati" target="_blank" aria-label="LinkedIn" title="LinkedIn"><span class="icon icon-linkedin"></span></a></li>
+        <li><a href="https://github.com/med-taha-fourati" target="_blank" aria-label="GitHub" title="GitHub"><span class="icon icon-github"></span></a></li>
+        <li><a href="mailto:tahafourati11edu@gmail.com" aria-label="Email" title="Email"><span class="icon icon-gmail"></span></a></li>
+      </ul>
+    </aside>
+    <nav class="side">
+      <a href="index.html">Accueil</a>
+      <a href="parcours.html">Parcours</a>
+      <a href="competences.html">Compétences</a>
+      <a href="experiences.html" class="active">Stages</a>
+      <a href="evenements.html">Évènements</a>
+      <a href="matieres.html">Matières</a>
+      <a href="passions.html">Passions</a>
+      <a href="quizz.html">Quizz</a>
+      <a href="contact.html">Contact</a>
+      <a href="temoignage.html">Témoignage IIT</a>
+    </nav>
+  </div>
+
+  <div class="content">
+    <main>
+    <section class="my-4 titre">
+      <h1>Stages et expériences professionnelles</h1>
+    </section>
+
+    <section class="my-4">
+      <article class="mb-4 step">
+        <h2>ElectroSoft, Sfax, Tunisie</h2>
+        <p><strong>Poste :</strong> Développeur Full-Stack (Next.js / NestJS)</p>
+        <p><strong>Période :</strong> Février 2026 – Juin 2026</p>
+        <ul>
+          <li><strong>Plateforme de conférences :</strong> Architecture d'une application web de gestion de conférences (soumissions des intervenants, programmation, inscriptions) avec Next.js et NestJS, authentification JWT et RBAC.</li>
+          <li><strong>DevOps :</strong> Conteneurisation avec Docker et Docker Compose ; configuration de pipelines CI/CD pour les tests automatisés et le déploiement sur un VPS.</li>
+        </ul>
+      </article>
+
+      <hr>
+
+      <article class="mb-4 step">
+        <h2>Sifo-Consulting, Sfax, Tunisie</h2>
+        <p><strong>Poste :</strong> Développeur Full-Stack stagiaire (Next.js / Flask)</p>
+        <p><strong>Période :</strong> Juillet 2025 – Août 2025</p>
+        <ul>
+          <li><strong>Plateforme d'analyse SEO :</strong> Développement d'une plateforme full-stack d'analyse SEO intégrant Google Search Console et Indexing APIs avec un tableau de bord Next.js et un middleware Flask.</li>
+          <li><strong>Tableau de bord :</strong> Mise en place de métriques de performance en temps réel avec rendu côté serveur, routage dynamique et visualisations Chart.js.</li>
+        </ul>
+      </article>
+
+      <hr>
+
+      <article class="mb-4 step">
+        <h2>Codily, Sfax, Tunisie</h2>
+        <p><strong>Poste :</strong> Développeur Full-Stack stagiaire (Laravel)</p>
+        <p><strong>Période :</strong> Juillet 2024 – Août 2024</p>
+        <ul>
+          <li><strong>Plateforme de réseaux sociaux :</strong> Développement d'une application de réseaux sociaux avec profils utilisateurs, publications, commentaires, mentions J'aime et notifications avec Laravel et Livewire.</li>
+          <li><strong>Base de données :</strong> Conception d'un schéma MySQL normalisé avec Eloquent ORM et mise en place d'une API RESTful avec authentification par jeton.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

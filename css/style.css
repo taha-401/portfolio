@@ -41,8 +41,8 @@ a {
 }
 a:hover,
 a:focus {
-  color: var(--color-white);
-  text-decoration: none;
+  color: var(--color-accent-light);
+  /* text-decoration: none; */
 }
 
 .cadre {
@@ -258,6 +258,13 @@ pre {
   padding: 1.2rem;
 }
 
+.directx9-image {
+  display: block;
+  max-width: 100%;
+  height: 300px;
+  margin: 0 auto;
+}
+
 .topbar {
   display: none;
 }
@@ -365,4 +372,24 @@ pre {
   #carouselDX .carousel-item img {
     height: 240px;
   }
+}
+
+.cv-frame {
+  display: block;
+  width: 100%;
+  height: 800px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+}
+
+.experience-location {
+  color: var(--color-accent-light);
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+.experience-location:hover {
+  color: var(--color-accent-light);
+  cursor:help;
 }
